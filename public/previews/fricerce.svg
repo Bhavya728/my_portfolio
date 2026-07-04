@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="'JetBrains Mono', monospace">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffb63a" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="core" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffe6b3"/><stop offset="60%" stop-color="#ffb63a"/><stop offset="100%" stop-color="#ffb63a00"/>
+    </radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a1020"/><stop offset="100%" stop-color="#04070f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#fade)"/>
+  <rect width="800" height="500" fill="url(#grid)"/>
+  <g stroke="#ffb63a" stroke-width="3" fill="none" opacity="0.8">
+    <path d="M24 54V24H54"/><path d="M776 54V24H746"/><path d="M24 446V476H54"/><path d="M776 446V476H746"/>
+  </g>
+  <circle cx="620" cy="250" r="86" fill="none" stroke="#ffb63a" stroke-width="2" opacity="0.5"/>
+  <circle cx="620" cy="250" r="60" fill="none" stroke="#ffb63a" stroke-width="1.5" stroke-dasharray="6 8" opacity="0.7"/>
+  <circle cx="620" cy="250" r="30" fill="url(#core)"/>
+  <text x="60" y="150" fill="#ffd27a" font-size="46" font-weight="700" letter-spacing="2">FRICERCE</text>
+  <text x="62" y="182" fill="#ffb63a" font-size="18" letter-spacing="4">AI SHOPPING COPILOT</text>
+  <text x="62" y="300" fill="#9fb3c8" font-size="15">◈ Groq LLM · dual-path retrieval</text>
+  <text x="62" y="326" fill="#9fb3c8" font-size="15">◈ FastAPI · Next.js · SSE stream</text>
+  <g fill="#ffb63a">
+    <rect x="62" y="360" width="120" height="8" opacity="0.9"/>
+    <rect x="62" y="376" width="80" height="8" opacity="0.5"/>
+    <rect x="62" y="392" width="150" height="8" opacity="0.3"/>
+  </g>
+  <text x="60" y="452" fill="#ffb63a" font-size="12" letter-spacing="3" opacity="0.6">PREVIEW // SWAP FOR A REAL SCREENSHOT</text>
+</svg>

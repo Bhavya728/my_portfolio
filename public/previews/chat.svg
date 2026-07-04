@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="'JetBrains Mono', monospace">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#5b8dff" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a1020"/><stop offset="100%" stop-color="#04070f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#fade)"/>
+  <rect width="800" height="500" fill="url(#grid)"/>
+  <g stroke="#5b8dff" stroke-width="3" fill="none" opacity="0.8">
+    <path d="M24 54V24H54"/><path d="M776 54V24H746"/><path d="M24 446V476H54"/><path d="M776 446V476H746"/>
+  </g>
+  <g fill="none" stroke="#5b8dff" opacity="0.7">
+    <rect x="540" y="150" width="150" height="60" rx="10" stroke-width="2"/>
+    <rect x="590" y="230" width="150" height="60" rx="10" stroke-width="2" opacity="0.6"/>
+    <rect x="540" y="310" width="120" height="50" rx="10" stroke-width="2" opacity="0.4"/>
+  </g>
+  <polyline points="70,430 110,410 150,420 190,395 230,405 270,380" fill="none" stroke="#3be0ff" stroke-width="2" opacity="0.7"/>
+  <text x="60" y="150" fill="#8af5ff" font-size="44" font-weight="700" letter-spacing="1">CHATSPHERE</text>
+  <text x="62" y="182" fill="#5b8dff" font-size="18" letter-spacing="4">REAL-TIME CHAT @ SCALE</text>
+  <text x="62" y="300" fill="#9fb3c8" font-size="15">◈ 1,200+ users · &lt;300ms · WebRTC</text>
+  <text x="62" y="326" fill="#9fb3c8" font-size="15">◈ -30% memory · -35% bandwidth</text>
+  <text x="60" y="452" fill="#5b8dff" font-size="12" letter-spacing="3" opacity="0.6">PREVIEW // SWAP FOR A REAL SCREENSHOT</text>
+</svg>
